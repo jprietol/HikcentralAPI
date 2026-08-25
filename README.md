@@ -67,3 +67,10 @@ Use `verify_ssl=False` solamente en entornos controlados de desarrollo.
 ```bash
 pytest
 ```
+
+## Creacion de libreria.
+
+```python
+python -m pip install build
+python -m build
+```
